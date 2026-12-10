@@ -18,7 +18,7 @@ Run the download command using the direct link provided with the lab. Unzip the 
 
 ```bash
 cd ~/Downloads
-curl -fL "https://github.com/PadeanuVlad1501/lab_script_repo/raw/refs/heads/main/IR/PHP2Shell_Evidence.zip" -o PHP2Shell_Evidence.zip
+curl -fL "https://data.bhislabs.com/PHP2Shell_Evidence.zip" -o PHP2Shell_Evidence.zip
 unzip PHP2Shell_Evidence.zip
 ```
 
